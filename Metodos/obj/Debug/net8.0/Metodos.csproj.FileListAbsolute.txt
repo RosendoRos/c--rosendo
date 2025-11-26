@@ -1,0 +1,14 @@
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\bin\Debug\net8.0\Metodos.exe
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\bin\Debug\net8.0\Metodos.deps.json
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\bin\Debug\net8.0\Metodos.runtimeconfig.json
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\bin\Debug\net8.0\Metodos.dll
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\bin\Debug\net8.0\Metodos.pdb
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.AssemblyInfoInputs.cache
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.AssemblyInfo.cs
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.csproj.CoreCompileInputs.cache
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.dll
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\refint\Metodos.dll
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.pdb
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\Metodos.genruntimeconfig.cache
+C:\Users\LeoA\source\repos\C#FromScratch\Metodos\obj\Debug\net8.0\ref\Metodos.dll

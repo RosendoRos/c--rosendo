@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rosen\\Downloads\\C#FromScratch\\C#FromScratch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC7F89EF-23D1-4B88-B0EF-FEDAFA851B76}|ControlFlowStatements\\ControlFlowStatements.csproj|c:\\users\\rosen\\downloads\\c#fromscratch\\c#fromscratch\\controlflowstatements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FC7F89EF-23D1-4B88-B0EF-FEDAFA851B76}|ControlFlowStatements\\ControlFlowStatements.csproj|solutionrelative:controlflowstatements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55FA5AB-0F34-430B-A17B-3117156E70D3}|LINQ\\LINQ.csproj|c:\\users\\rosen\\downloads\\c#fromscratch\\c#fromscratch\\linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55FA5AB-0F34-430B-A17B-3117156E70D3}|LINQ\\LINQ.csproj|solutionrelative:linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rosen\\Downloads\\C#FromScratch\\C#FromScratch\\ControlFlowStatements\\Program.cs",
+              "RelativeDocumentMoniker": "ControlFlowStatements\\Program.cs",
+              "ToolTip": "C:\\Users\\rosen\\Downloads\\C#FromScratch\\C#FromScratch\\ControlFlowStatements\\Program.cs",
+              "RelativeToolTip": "ControlFlowStatements\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T15:31:20.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rosen\\Downloads\\C#FromScratch\\C#FromScratch\\LINQ\\Program.cs",
+              "RelativeDocumentMoniker": "LINQ\\Program.cs",
+              "ToolTip": "C:\\Users\\rosen\\Downloads\\C#FromScratch\\C#FromScratch\\LINQ\\Program.cs",
+              "RelativeToolTip": "LINQ\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T20:25:13.087Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
